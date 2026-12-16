@@ -1,23 +1,14 @@
 <div align="center">
 
-<!-- Tokyo Night Hero Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=210&section=header&text=Gaurav%20Thakur&fontSize=46&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Engineer%20%7C%20Cybersecurity%20%26%20Agent%20Systems&descAlignY=63&descSize=16" alt="Gaurav Thakur Banner" />
+<!-- Tokyo Night Self-Hosted Hero Banner -->
+<img width="100%" src="./assets/banner.svg" alt="Gaurav Thakur - AI & Full-Stack Engineer" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=7AA2F7&center=true&vCenter=true&width=760&lines=Building+Production+AI+Systems+%26+Multi-Agent+Architectures;Next.js+15+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Claude+3.5+API;Cybersecurity+Analyst+%26+Full-Stack+Developer+(5%2B+Years)" alt="Typing SVG" />
-</a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=680&lines=Building+Production+AI+Systems+%26+Agent+Architectures;Next.js+15+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Claude+3.5+API;Cybersecurity+Analyst+%26+Full-Stack+Dev+(5%2B+Years)" alt="Typing SVG" /></a>
 
 <br/>
 
 <!-- Contact & Quick Links (No Phone Number) -->
-<a href="mailto:heyiamgt@protonmail.com">
-  <img src="https://img.shields.io/badge/Email-heyiamgt%40protonmail.com-1a1b27?style=for-the-badge&logo=protonmail&logoColor=bb9af7&labelColor=24283b" alt="Email" />
-</a>
-<a href="https://gaurav-portfolio-hyiamgt.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Live_Site-1a1b27?style=for-the-badge&logo=vercel&logoColor=7aa2f7&labelColor=24283b" alt="Portfolio" />
-</a>
-<img src="https://img.shields.io/badge/Location-Mohali%2C%20Punjab%2C%20India-1a1b27?style=for-the-badge&logo=googlemaps&logoColor=9ece6a&labelColor=24283b" alt="Location" />
-<img src="https://komarev.com/ghpvc/?username=Mr-Gt-hash&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
+<a href="https://www.linkedin.com/in/heyiamgt"><img src="https://img.shields.io/badge/LinkedIn-heyiamgt-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7&labelColor=24283b" alt="LinkedIn" /></a>&nbsp;<a href="mailto:heyiamgt@protonmail.com"><img src="https://img.shields.io/badge/Email-heyiamgt%40protonmail.com-1a1b27?style=for-the-badge&logo=protonmail&logoColor=bb9af7&labelColor=24283b" alt="Email" /></a>&nbsp;<a href="https://gaurav-portfolio-hyiamgt.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live_Site-1a1b27?style=for-the-badge&logo=vercel&logoColor=7dcfff&labelColor=24283b" alt="Portfolio" /></a>&nbsp;<img src="https://img.shields.io/badge/Location-Mohali%2C%20India-1a1b27?style=for-the-badge&logo=googlemaps&logoColor=9ece6a&labelColor=24283b" alt="Location" />&nbsp;<img src="https://komarev.com/ghpvc/?username=Mr-Gt-hash&label=Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
@@ -104,39 +95,39 @@
 
 **AI & Generative AI**
 <p>
-  <img src="https://img.shields.io/badge/Claude_3.5_API-1a1b27?style=for-the-badge&logo=anthropic&logoColor=bb9af7" />
-  <img src="https://img.shields.io/badge/RAG_Architecture-1a1b27?style=for-the-badge&logo=openai&logoColor=7aa2f7" />
-  <img src="https://img.shields.io/badge/Multi--Agent_Systems-1a1b27?style=for-the-badge&logo=probot&logoColor=9ece6a" />
-  <img src="https://img.shields.io/badge/Vector_Search-1a1b27?style=for-the-badge&logo=databricks&logoColor=7dcfff" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-1a1b27?style=for-the-badge&logo=sparkles&logoColor=e0af68" />
+  <img src="https://img.shields.io/badge/Claude_3.5_API-1a1b27?style=for-the-badge&logo=anthropic&logoColor=bb9af7" alt="Claude 3.5 API" />
+  <img src="https://img.shields.io/badge/RAG_Architecture-1a1b27?style=for-the-badge&logo=openai&logoColor=7aa2f7" alt="RAG Architecture" />
+  <img src="https://img.shields.io/badge/Multi--Agent_Systems-1a1b27?style=for-the-badge&logo=probot&logoColor=9ece6a" alt="Multi-Agent Systems" />
+  <img src="https://img.shields.io/badge/Vector_Search-1a1b27?style=for-the-badge&logo=databricks&logoColor=7dcfff" alt="Vector Search" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-1a1b27?style=for-the-badge&logo=sparkles&logoColor=e0af68" alt="Prompt Engineering" />
 </p>
 
 **Frontend**
 <p>
-  <img src="https://img.shields.io/badge/Next.js_15-1a1b27?style=for-the-badge&logo=nextdotjs&logoColor=c0caf5" />
-  <img src="https://img.shields.io/badge/React_19-1a1b27?style=for-the-badge&logo=react&logoColor=7dcfff" />
-  <img src="https://img.shields.io/badge/TypeScript-1a1b27?style=for-the-badge&logo=typescript&logoColor=7aa2f7" />
-  <img src="https://img.shields.io/badge/JavaScript_ES6+-1a1b27?style=for-the-badge&logo=javascript&logoColor=e0af68" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-1a1b27?style=for-the-badge&logo=tailwindcss&logoColor=7dcfff" />
+  <img src="https://img.shields.io/badge/Next.js_15-1a1b27?style=for-the-badge&logo=nextdotjs&logoColor=c0caf5" alt="Next.js 15" />
+  <img src="https://img.shields.io/badge/React_19-1a1b27?style=for-the-badge&logo=react&logoColor=7dcfff" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-1a1b27?style=for-the-badge&logo=typescript&logoColor=7aa2f7" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript_ES6+-1a1b27?style=for-the-badge&logo=javascript&logoColor=e0af68" alt="JavaScript ES6+" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-1a1b27?style=for-the-badge&logo=tailwindcss&logoColor=7dcfff" alt="Tailwind CSS" />
 </p>
 
 **Backend & Databases**
 <p>
-  <img src="https://img.shields.io/badge/Node.js-1a1b27?style=for-the-badge&logo=nodedotjs&logoColor=9ece6a" />
-  <img src="https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=7aa2f7" />
-  <img src="https://img.shields.io/badge/Express.js-1a1b27?style=for-the-badge&logo=express&logoColor=c0caf5" />
-  <img src="https://img.shields.io/badge/PostgreSQL-1a1b27?style=for-the-badge&logo=postgresql&logoColor=7aa2f7" />
-  <img src="https://img.shields.io/badge/MongoDB-1a1b27?style=for-the-badge&logo=mongodb&logoColor=9ece6a" />
-  <img src="https://img.shields.io/badge/Prisma_ORM-1a1b27?style=for-the-badge&logo=prisma&logoColor=bb9af7" />
+  <img src="https://img.shields.io/badge/Node.js-1a1b27?style=for-the-badge&logo=nodedotjs&logoColor=9ece6a" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=7aa2f7" alt="Python" />
+  <img src="https://img.shields.io/badge/Express.js-1a1b27?style=for-the-badge&logo=express&logoColor=c0caf5" alt="Express.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-1a1b27?style=for-the-badge&logo=postgresql&logoColor=7aa2f7" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-1a1b27?style=for-the-badge&logo=mongodb&logoColor=9ece6a" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Prisma_ORM-1a1b27?style=for-the-badge&logo=prisma&logoColor=bb9af7" alt="Prisma ORM" />
 </p>
 
 **Cloud, DevOps & Cybersecurity**
 <p>
-  <img src="https://img.shields.io/badge/AWS_(EC2%20%7C%20S3%20%7C%20RDS%20%7C%20IAM%20%7C%20VPC)-1a1b27?style=for-the-badge&logo=amazonaws&logoColor=e0af68" />
-  <img src="https://img.shields.io/badge/Docker-1a1b27?style=for-the-badge&logo=docker&logoColor=7dcfff" />
-  <img src="https://img.shields.io/badge/Kubernetes-1a1b27?style=for-the-badge&logo=kubernetes&logoColor=7aa2f7" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-1a1b27?style=for-the-badge&logo=githubactions&logoColor=7aa2f7" />
-  <img src="https://img.shields.io/badge/OWASP_Compliance-1a1b27?style=for-the-badge&logo=owasp&logoColor=f7768e" />
+  <img src="https://img.shields.io/badge/AWS_(EC2%20%7C%20S3%20%7C%20RDS%20%7C%20IAM%20%7C%20VPC)-1a1b27?style=for-the-badge&logo=amazonaws&logoColor=e0af68" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-1a1b27?style=for-the-badge&logo=docker&logoColor=7dcfff" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-1a1b27?style=for-the-badge&logo=kubernetes&logoColor=7aa2f7" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-1a1b27?style=for-the-badge&logo=githubactions&logoColor=7aa2f7" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/OWASP_Compliance-1a1b27?style=for-the-badge&logo=owasp&logoColor=f7768e" alt="OWASP Compliance" />
 </p>
 
 ---
@@ -173,8 +164,8 @@
 ### GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Mr-Gt-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="Mr-Gt-hash GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Gt-hash&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mr-Gt-hash&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="Mr-Gt-hash GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Gt-hash&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -182,9 +173,5 @@
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mr-Gt-hash&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=c0caf5&area=true" alt="Contribution Graph" />
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=95&section=footer" alt="Footer Banner" />
+  <img width="100%" src="./assets/footer.svg" alt="Footer Banner" />
 </div>
