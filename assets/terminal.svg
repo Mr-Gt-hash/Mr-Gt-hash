@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" width="100%" height="250" role="img" aria-label="gt@github terminal profile">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16161e"/>
+      <stop offset="100%" stop-color="#1a1b26"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="250" rx="14" fill="url(#termBg)" stroke="#292e42" stroke-width="1.5"/>
+  <path d="M0,14 A14,14 0 0,1 14,0 L1086,0 A14,14 0 0,1 1100,14 L1100,38 L0,38 Z" fill="#1f2335"/>
+  <circle cx="24" cy="19" r="6" fill="#f7768e"/>
+  <circle cx="44" cy="19" r="6" fill="#e0af68"/>
+  <circle cx="64" cy="19" r="6" fill="#9ece6a"/>
+  <text x="550" y="23" text-anchor="middle" fill="#565f89" font-family="Consolas, Menlo, monospace" font-size="13">gt@mohali: ~/workspace</text>
+
+  <text x="32" y="72" fill="#9ece6a" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="700">$ cat about.json</text>
+
+  <text x="32" y="102" fill="#565f89" font-family="Consolas, Menlo, monospace" font-size="15">{</text>
+  <text x="56" y="128" fill="#7aa2f7" font-family="Consolas, Menlo, monospace" font-size="15">"currently_hacking":</text>
+  <text x="275" y="128" fill="#c0caf5" font-family="Consolas, Menlo, monospace" font-size="15">"Multi-agent orchestration, RAG engines &amp; SOC copilots",</text>
+
+  <text x="56" y="156" fill="#7aa2f7" font-family="Consolas, Menlo, monospace" font-size="15">"daily_drivers":</text>
+  <text x="275" y="156" fill="#e0af68" font-family="Consolas, Menlo, monospace" font-size="15">["Next.js 15", "TypeScript", "Python", "Claude API", "AWS"],</text>
+
+  <text x="56" y="184" fill="#7aa2f7" font-family="Consolas, Menlo, monospace" font-size="15">"side_quests":</text>
+  <text x="275" y="184" fill="#bb9af7" font-family="Consolas, Menlo, monospace" font-size="15">"Zero-dependency desktop automation &amp; defensive security tools",</text>
+
+  <text x="56" y="212" fill="#7aa2f7" font-family="Consolas, Menlo, monospace" font-size="15">"reach_me":</text>
+  <text x="275" y="212" fill="#7dcfff" font-family="Consolas, Menlo, monospace" font-size="15">"heyiamgt@protonmail.com  •  linkedin.com/in/heyiamgt"</text>
+  <text x="32" y="236" fill="#565f89" font-family="Consolas, Menlo, monospace" font-size="15">}</text>
+</svg>
