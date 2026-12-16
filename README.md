@@ -164,8 +164,8 @@
 ### GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mr-Gt-hash&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="Mr-Gt-hash GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Gt-hash&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mr-Gt-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="Mr-Gt-hash GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Gt-hash&layout=compact&langs_count=6&card_width=380&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" alt="Top Languages" />
 </div>
 
 <div align="center">
